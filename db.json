@@ -349,6 +349,15 @@
   ],
   "auditLogs": [
     {
+      "log_id": "LOG6912",
+      "employee_id": "EMP2014",
+      "action": "Successful Login (Session: SESS93929)",
+      "performed_by": "employee@vpa.com",
+      "timestamp": "2026-07-02T07:25:20.998Z",
+      "ip_address": "127.0.0.1",
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0"
+    },
+    {
       "log_id": "LOG43011",
       "employee_id": "EMP2014",
       "action": "Successful Login (Session: SESS12971)",
@@ -395,6 +404,18 @@
     }
   ],
   "sessions": [
+    {
+      "session_id": "SESS93929",
+      "employee_id": "EMP2014",
+      "employee_name": "Rahul Sharma",
+      "employee_email": "employee@vpa.com",
+      "role": "Employee",
+      "login_time": "2026-07-02T07:25:20.995Z",
+      "device": "Desktop",
+      "ip": "127.0.0.1",
+      "browser": "Chrome",
+      "status": "Active"
+    },
     {
       "session_id": "SESS12971",
       "employee_id": "EMP2014",

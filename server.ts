@@ -703,30 +703,60 @@ async function startServer() {
   });
 
   app.post("/api/categories", authenticateToken, requireAdmin, (req: any, res) => {
-    const { name } = req.body;
-    if (!name || name.trim() === "") {
-      return res.status(400).json({ error: "Category name is required" });
+
+    const {
+        category_name,
+        category_code,
+        description,
+        status
+    } = req.body;
+
+    if (!category_name || category_name.trim() === "") {
+        return res.status(400).json({
+            error: "Category name is required"
+        });
     }
 
     const db = getDB();
-    const exists = db.categories.find((c) => c.category_name.toLowerCase() === name.trim().toLowerCase());
+
+    const exists = db.categories.find(
+        (c) =>
+            c.category_name.toLowerCase() ===
+            category_name.trim().toLowerCase()
+    );
+
     if (exists) {
-      return res.status(400).json({ error: "This category name already exists" });
+        return res.status(400).json({
+            error: "This category name already exists"
+        });
     }
 
-    const nextId = "CAT" + String(db.categories.length + 1).padStart(3, "0");
+    const nextId =
+        "CAT" +
+        String(db.categories.length + 1).padStart(3, "0");
+
     const newCat: Category = {
-      category_id: nextId,
-      category_name: name.trim(),
-      status: "Active"
+        category_id: nextId,
+        category_name: category_name.trim(),
+        category_code,
+        description,
+        status: status || "Active"
     };
 
     db.categories.push(newCat);
-    logAction(req.user.emp_id, req.user.email, `Created New Request Category: ${name}`, req);
+
+    logAction(
+        req.user.emp_id,
+        req.user.email,
+        `Created New Request Category: ${category_name}`,
+        req
+    );
+
     saveDB(db);
 
     res.status(201).json(newCat);
-  });
+
+});
 
   app.put("/api/categories/:id", authenticateToken, requireAdmin, (req: any, res) => {
     const { id } = req.params;
