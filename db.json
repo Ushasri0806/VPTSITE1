@@ -1,0 +1,435 @@
+{
+  "users": [
+    {
+      "emp_id": "EMP1001",
+      "name": "Swaroop Reddy Admin",
+      "email": "admin@vpa.com",
+      "password_hash": "sha256_admin123_salt_vpa",
+      "role": "Admin",
+      "status": "Active",
+      "department": "IT Administration",
+      "phone": "+1 (555) 019-2831",
+      "created_at": "2026-06-02T05:14:50.827Z",
+      "updated_at": "2026-06-02T05:14:50.827Z"
+    },
+    {
+      "emp_id": "EMP2014",
+      "name": "Rahul Sharma",
+      "email": "employee@vpa.com",
+      "password_hash": "sha256_emp123_salt_vpa",
+      "role": "Employee",
+      "status": "Active",
+      "department": "E-Office Engineering",
+      "phone": "+1 (555) 014-9922",
+      "created_at": "2026-06-07T05:14:50.827Z",
+      "updated_at": "2026-07-02T05:35:39.611Z"
+    },
+    {
+      "emp_id": "EMP2015",
+      "name": "Priya Patel",
+      "email": "priya@vpa.com",
+      "password_hash": "sha256_emp123_salt_vpa",
+      "role": "Employee",
+      "status": "Active",
+      "department": "Human Resources",
+      "phone": "+1 (555) 018-4821",
+      "created_at": "2026-06-12T05:14:50.827Z",
+      "updated_at": "2026-06-12T05:14:50.827Z"
+    },
+    {
+      "emp_id": "EMP2016",
+      "name": "Amit Kumar",
+      "email": "amit@vpa.com",
+      "password_hash": "sha256_emp123_salt_vpa",
+      "role": "Employee",
+      "status": "Active",
+      "department": "Corporate Marketing",
+      "phone": "+1 (555) 017-3811",
+      "created_at": "2026-06-17T05:14:50.827Z",
+      "updated_at": "2026-06-17T05:14:50.827Z"
+    }
+  ],
+  "categories": [
+    {
+      "category_id": "CAT001",
+      "category_name": "Email Creation",
+      "status": "Active"
+    },
+    {
+      "category_id": "CAT002",
+      "category_name": "Website Update",
+      "status": "Active"
+    },
+    {
+      "category_id": "CAT003",
+      "category_name": "Personal Details Update",
+      "status": "Active"
+    },
+    {
+      "category_id": "CAT004",
+      "category_name": "E-Office Access",
+      "status": "Active"
+    },
+    {
+      "category_id": "CAT005",
+      "category_name": "ID Card Request",
+      "status": "Active"
+    },
+    {
+      "category_id": "CAT006",
+      "category_name": "Laptop Allocation",
+      "status": "Active"
+    },
+    {
+      "category_id": "CAT007",
+      "category_name": "Leave Request",
+      "status": "Active"
+    },
+    {
+      "category_id": "CAT008",
+      "category_name": "Software Installation",
+      "status": "Active"
+    },
+    {
+      "category_id": "CAT009",
+      "category_name": "Access Request",
+      "status": "Active"
+    },
+    {
+      "category_id": "CAT010",
+      "category_name": "Other Systems Support",
+      "status": "Active"
+    }
+  ],
+  "requests": [
+    {
+      "request_id": "REQ5007",
+      "employee_id": "EMP2014",
+      "employee_name": "Rahul Sharma",
+      "employee_email": "employee@vpa.com",
+      "category": "E-Office Access",
+      "subject": "yuudtfiu",
+      "description": "hyy8568e8",
+      "priority": "Low",
+      "status": "Rejected",
+      "created_date": "2026-07-02T05:36:47.046Z",
+      "updated_date": "2026-07-02T05:37:29.339Z",
+      "timeline": [
+        {
+          "status": "Pending",
+          "updated_by": "Rahul Sharma",
+          "timestamp": "2026-07-02T05:36:47.046Z",
+          "notes": "Internal request registered successfully"
+        },
+        {
+          "status": "Rejected",
+          "updated_by": "Rahul Sharma",
+          "timestamp": "2026-07-02T05:37:29.339Z",
+          "notes": "Cancelled by employee"
+        }
+      ],
+      "comments": [],
+      "remarks": "Cancelled by employee"
+    },
+    {
+      "request_id": "REQ5006",
+      "employee_id": "EMP2014",
+      "employee_name": "Rahul Sharma",
+      "employee_email": "employee@vpa.com",
+      "category": "Email Creation",
+      "subject": "urgent",
+      "description": "asdfklan",
+      "priority": "High",
+      "status": "Rejected",
+      "created_date": "2026-07-02T05:30:50.390Z",
+      "updated_date": "2026-07-02T05:37:17.049Z",
+      "timeline": [
+        {
+          "status": "Pending",
+          "updated_by": "Rahul Sharma",
+          "timestamp": "2026-07-02T05:30:50.390Z",
+          "notes": "Internal request registered successfully"
+        },
+        {
+          "status": "Rejected",
+          "updated_by": "Rahul Sharma",
+          "timestamp": "2026-07-02T05:37:17.049Z",
+          "notes": "Cancelled by employee"
+        }
+      ],
+      "comments": [],
+      "remarks": "Cancelled by employee"
+    },
+    {
+      "request_id": "REQ5001",
+      "employee_id": "EMP2014",
+      "employee_name": "Rahul Sharma",
+      "employee_email": "employee@vpa.com",
+      "department": "E-Office Engineering",
+      "category": "E-Office Access",
+      "subject": "Access to Production Deployment Server",
+      "description": "Need SSH access keys to push current E-Office updates to production deployment environment for client review.",
+      "priority": "Urgent",
+      "status": "Completed",
+      "created_date": "2026-06-24T05:14:50.827Z",
+      "updated_date": "2026-06-26T05:14:50.827Z",
+      "remarks": "Access granted via LDAP group membership.",
+      "attachment": "production_access_form.pdf",
+      "timeline": [
+        {
+          "status": "Pending",
+          "updated_by": "Rahul Sharma",
+          "timestamp": "2026-06-24T05:14:50.827Z",
+          "notes": "Request submitted successfully"
+        },
+        {
+          "status": "Assigned",
+          "updated_by": "Swaroop Reddy Admin",
+          "timestamp": "2026-06-25T05:14:50.827Z",
+          "notes": "Assigned to Security Operations Team"
+        },
+        {
+          "status": "In Progress",
+          "updated_by": "Swaroop Reddy Admin",
+          "timestamp": "2026-06-25T05:14:50.827Z",
+          "notes": "Verifying approval requirements"
+        },
+        {
+          "status": "Completed",
+          "updated_by": "Swaroop Reddy Admin",
+          "timestamp": "2026-06-26T05:14:50.827Z",
+          "notes": "Access granted via LDAP group membership."
+        }
+      ],
+      "comments": [
+        {
+          "comment_id": "COM001",
+          "author_name": "Swaroop Reddy Admin",
+          "author_email": "admin@vpa.com",
+          "author_role": "Admin",
+          "content": "Please upload the authorization mail from your engineering lead.",
+          "timestamp": "2026-06-25T04:14:50.827Z"
+        },
+        {
+          "comment_id": "COM002",
+          "author_name": "Rahul Sharma",
+          "author_email": "employee@vpa.com",
+          "author_role": "Employee",
+          "content": "I have attached the authorization email in the attachment section.",
+          "timestamp": "2026-06-25T05:14:50.827Z"
+        }
+      ]
+    },
+    {
+      "request_id": "REQ5002",
+      "employee_id": "EMP2014",
+      "employee_name": "Rahul Sharma",
+      "employee_email": "employee@vpa.com",
+      "department": "E-Office Engineering",
+      "category": "Laptop Allocation",
+      "subject": "MacBook Pro M3 Pro Replacement",
+      "description": "My current local MacBook Pro development machine has severe battery inflation. Need a replacement laptop as soon as possible to continue development.",
+      "priority": "High",
+      "status": "In Progress",
+      "created_date": "2026-06-28T05:14:50.827Z",
+      "updated_date": "2026-06-29T05:14:50.827Z",
+      "remarks": "Replacement ordered and waiting in IT warehouse.",
+      "attachment": "battery_issue_screenshot.jpg",
+      "timeline": [
+        {
+          "status": "Pending",
+          "updated_by": "Rahul Sharma",
+          "timestamp": "2026-06-28T05:14:50.827Z",
+          "notes": "Request submitted"
+        },
+        {
+          "status": "In Progress",
+          "updated_by": "Swaroop Reddy Admin",
+          "timestamp": "2026-06-29T05:14:50.827Z",
+          "notes": "Verified swelling issue, device catalog allocated."
+        }
+      ],
+      "comments": [
+        {
+          "comment_id": "COM003",
+          "author_name": "Swaroop Reddy Admin",
+          "author_email": "admin@vpa.com",
+          "author_role": "Admin",
+          "content": "We have prioritized this. Please bring your swollen device to IT wing.",
+          "timestamp": "2026-06-29T05:14:50.827Z"
+        }
+      ]
+    },
+    {
+      "request_id": "REQ5003",
+      "employee_id": "EMP2015",
+      "employee_name": "Priya Patel",
+      "employee_email": "priya@vpa.com",
+      "department": "Human Resources",
+      "category": "Leave Request",
+      "subject": "Maternity Leave Extension Request",
+      "description": "Requesting a 2-week extension to my approved leave timeline due to medical recovery advice. Doctor's report is attached.",
+      "priority": "Medium",
+      "status": "Approved",
+      "created_date": "2026-06-27T05:14:50.827Z",
+      "updated_date": "2026-06-28T05:14:50.827Z",
+      "remarks": "Leave extended successfully in HRM roster.",
+      "attachment": "medical_report.pdf",
+      "timeline": [
+        {
+          "status": "Pending",
+          "updated_by": "Priya Patel",
+          "timestamp": "2026-06-27T05:14:50.827Z",
+          "notes": "Extension requested"
+        },
+        {
+          "status": "Approved",
+          "updated_by": "Swaroop Reddy Admin",
+          "timestamp": "2026-06-28T05:14:50.827Z",
+          "notes": "Approved based on valid medical practitioner note."
+        }
+      ],
+      "comments": []
+    },
+    {
+      "request_id": "REQ5004",
+      "employee_id": "EMP2016",
+      "employee_name": "Amit Kumar",
+      "employee_email": "amit@vpa.com",
+      "department": "Corporate Marketing",
+      "category": "Website Update",
+      "subject": "Q3 Campaign Banner Integration",
+      "description": "Please upload the campaign assets on the corporate landing site homepage. The image sizing should be 1920x600px as attached.",
+      "priority": "Medium",
+      "status": "Pending",
+      "created_date": "2026-07-01T05:14:50.827Z",
+      "updated_date": "2026-07-01T05:14:50.827Z",
+      "remarks": "",
+      "attachment": "campaign_banner_assets.zip",
+      "timeline": [
+        {
+          "status": "Pending",
+          "updated_by": "Amit Kumar",
+          "timestamp": "2026-07-01T05:14:50.827Z",
+          "notes": "Created request with asset payload"
+        }
+      ],
+      "comments": []
+    },
+    {
+      "request_id": "REQ5005",
+      "employee_id": "EMP2015",
+      "employee_name": "Priya Patel",
+      "employee_email": "priya@vpa.com",
+      "department": "Human Resources",
+      "category": "Software Installation",
+      "subject": "Adobe Acrobat DC Pro Installation",
+      "description": "Need Acrobat Pro license allocated to edit legal offer letters and contract templates for upcoming hires.",
+      "priority": "Low",
+      "status": "Returned for Changes",
+      "created_date": "2026-06-26T05:14:50.827Z",
+      "updated_date": "2026-06-27T05:14:50.827Z",
+      "remarks": "Needs corporate purchasing code justification.",
+      "timeline": [
+        {
+          "status": "Pending",
+          "updated_by": "Priya Patel",
+          "timestamp": "2026-06-26T05:14:50.827Z",
+          "notes": "Installation request raised"
+        },
+        {
+          "status": "Returned for Changes",
+          "updated_by": "Swaroop Reddy Admin",
+          "timestamp": "2026-06-27T05:14:50.827Z",
+          "notes": "Returned. Standard license depleted, provide department cost center code."
+        }
+      ],
+      "comments": []
+    }
+  ],
+  "auditLogs": [
+    {
+      "log_id": "LOG43011",
+      "employee_id": "EMP2014",
+      "action": "Successful Login (Session: SESS12971)",
+      "performed_by": "employee@vpa.com",
+      "timestamp": "2026-07-02T05:35:07.138Z",
+      "ip_address": "127.0.0.1",
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0"
+    },
+    {
+      "log_id": "LOG67559",
+      "employee_id": "EMP2014",
+      "action": "Successful Login (Session: SESS48781)",
+      "performed_by": "employee@vpa.com",
+      "timestamp": "2026-07-02T05:29:10.607Z",
+      "ip_address": "127.0.0.1",
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0"
+    },
+    {
+      "log_id": "LOG66691",
+      "employee_id": "EMP2014",
+      "action": "Successful Login (Session: SESS26943)",
+      "performed_by": "employee@vpa.com",
+      "timestamp": "2026-07-02T05:19:56.817Z",
+      "ip_address": "127.0.0.1",
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0"
+    },
+    {
+      "log_id": "LOG101",
+      "employee_id": "EMP1001",
+      "action": "System Initialized",
+      "performed_by": "admin@vpa.com",
+      "timestamp": "2026-06-22T05:14:50.827Z",
+      "ip_address": "127.0.0.1",
+      "browser": "Chrome 124.0.0"
+    },
+    {
+      "log_id": "LOG102",
+      "employee_id": "EMP1001",
+      "action": "Employee Created (EMP2014)",
+      "performed_by": "admin@vpa.com",
+      "timestamp": "2026-06-23T05:14:50.827Z",
+      "ip_address": "192.168.1.10",
+      "browser": "Chrome 124.0.0"
+    }
+  ],
+  "sessions": [
+    {
+      "session_id": "SESS12971",
+      "employee_id": "EMP2014",
+      "employee_name": "Rahul Sharma",
+      "employee_email": "employee@vpa.com",
+      "role": "Employee",
+      "login_time": "2026-07-02T05:35:07.129Z",
+      "device": "Desktop",
+      "ip": "127.0.0.1",
+      "browser": "Chrome",
+      "status": "Active"
+    },
+    {
+      "session_id": "SESS48781",
+      "employee_id": "EMP2014",
+      "employee_name": "Rahul Sharma",
+      "employee_email": "employee@vpa.com",
+      "role": "Employee",
+      "login_time": "2026-07-02T05:29:10.604Z",
+      "device": "Desktop",
+      "ip": "127.0.0.1",
+      "browser": "Chrome",
+      "status": "Active"
+    },
+    {
+      "session_id": "SESS26943",
+      "employee_id": "EMP2014",
+      "employee_name": "Rahul Sharma",
+      "employee_email": "employee@vpa.com",
+      "role": "Employee",
+      "login_time": "2026-07-02T05:19:56.813Z",
+      "device": "Desktop",
+      "ip": "127.0.0.1",
+      "browser": "Chrome",
+      "status": "Active"
+    }
+  ]
+}

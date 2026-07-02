@@ -1,0 +1,6 @@
+{
+  "name": "VPA Internal Request Management System",
+  "description": "An elegant, premium, enterprise-level internal request management system designed for VPA, with robust tracking, analytics, employee administration, and session security auditing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
